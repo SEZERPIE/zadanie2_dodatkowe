@@ -25,11 +25,3 @@ Uruchom klasę `IntroductionAppApplication` w IDE albo z folderu `introduction-a
 ```
 
 Lista aktorów: <http://localhost:8080/actor/>
-
----
-
-ing-boot/, VMware, Inc. or its affiliates.
-* https://spring.io/guides/gs/serving-web-content/, VMware, Inc. or its affiliates.
-* https://spring.io/guides/gs/accessing-data-mysql/, VMware, Inc. or its affiliates.
-* https://spring.io/guides/gs/rest-service/, VMware, Inc. or its affiliates.
-* https://spring.io/guides/tutorials/rest/, VMware, Inc. or its affiliates.
